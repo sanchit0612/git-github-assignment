@@ -23,10 +23,16 @@ def power(a, b):
     return a ** b
 
 
+def modulo(a, b):
+    if b == 0:
+        raise ValueError("Cannot divide by zero")
+    return a % b
+
+
 def main():
     print("Simple Calculator")
-    print("1. Add  2. Subtract  3. Multiply  4. Divide  5. Power")
-    choice = input("Choose an operation (1-5): ")
+    print("1. Add  2. Subtract  3. Multiply  4. Divide  5. Power  6. Modulo")
+    choice = input("Choose an operation (1-6): ")
     a = float(input("Enter first number: "))
     b = float(input("Enter second number: "))
 
@@ -36,6 +42,7 @@ def main():
         "3": multiply,
         "4": divide,
         "5": power,
+        "6": modulo,
     }
 
     if choice in operations:
