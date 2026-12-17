@@ -19,10 +19,14 @@ def divide(a, b):
     return a / b
 
 
+def power(a, b):
+    return a ** b
+
+
 def main():
     print("Simple Calculator")
-    print("1. Add  2. Subtract  3. Multiply  4. Divide")
-    choice = input("Choose an operation (1-4): ")
+    print("1. Add  2. Subtract  3. Multiply  4. Divide  5. Power")
+    choice = input("Choose an operation (1-5): ")
     a = float(input("Enter first number: "))
     b = float(input("Enter second number: "))
 
@@ -31,6 +35,7 @@ def main():
         "2": subtract,
         "3": multiply,
         "4": divide,
+        "5": power,
     }
 
     if choice in operations:
