@@ -6,7 +6,7 @@ resolving merge conflicts, remotes, cloning, pull requests, and tagging.
 
 ## Features
 
-- Add, subtract, multiply, divide
+- Supports addition, subtraction, multiplication, division, and exponentiation
 
 ## Usage
 
