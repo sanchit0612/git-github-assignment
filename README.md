@@ -6,7 +6,8 @@ resolving merge conflicts, remotes, cloning, pull requests, and tagging.
 
 ## Features
 
-- Add, subtract, multiply, divide
+- Add, subtract, multiply, divide, and raise to a power
+- Simple interactive CLI menu
 
 ## Usage
 
